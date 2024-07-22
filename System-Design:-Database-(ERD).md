@@ -2,7 +2,7 @@
 
 ### ERD
 
-![마니톡(Manitalk)](https://github.com/f-lab-edu/manitalk/assets/31975535/0444c730-a4cf-455a-a69a-608252adf650)
+![마니톡(Manitalk)](https://github.com/user-attachments/assets/e0e20e8e-a7be-4180-9b3e-b9d264d1bd8c)
 
 <br>
 
@@ -24,7 +24,12 @@
 <br>
 
 - 캐시 데이터: Redis
-    - key: `missoin:{user_room_id}`
-    - value: `"고마워"`
-
+    ```
+    key: `missoin:{user_room_id}`
+    value: `"고마워"`
+    ```
+    ```
+    key: `meta:missionCount`
+    value: 10
+    ```
 <br>
