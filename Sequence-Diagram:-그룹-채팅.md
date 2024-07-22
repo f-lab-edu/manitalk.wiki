@@ -4,4 +4,4 @@
 
 <br>
 
-![마니톡_시스템디자인-그룹채팅](https://github.com/f-lab-edu/manitalk/assets/31975535/8f07a911-636c-486f-9d7b-6115dea32535)
+![마니톡_시스템디자인-그룹채팅](https://github.com/user-attachments/assets/443dab9d-9224-4986-913b-261e59309a3c)
