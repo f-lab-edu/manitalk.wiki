@@ -4,6 +4,6 @@
 
 <br>
 
-![마니톡_시스템디자인-메시지 수발신](https://github.com/f-lab-edu/manitalk/assets/31975535/4af17654-9c58-489a-ab04-da14e6e946b5)
+![마니톡_시스템디자인-메시지 수발신](https://github.com/user-attachments/assets/d13b05b7-941b-4e7d-8028-460b9a2cf821)
 
 <br>
